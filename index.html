@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f2df" />
+    <meta name="description" content="A little sunshine, with The Beatles’ Here Comes the Sun." />
+    <title>Here Comes the Sun — a little light for your day</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="masthead">
+        <a class="wordmark" href="#top" aria-label="Here Comes the Sun home">
+          <span class="wordmark-sun" aria-hidden="true">✳</span>
+          <span>DAYLIGHT<br />RADIO</span>
+        </a>
+        <p class="issue-note">A small moment of good music <span aria-hidden="true">·</span> No. 01</p>
+      </header>
+
+      <section class="feature" id="top" aria-labelledby="song-title">
+        <div class="feature-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> The bright side of the playlist</p>
+          <h1 id="song-title">Here Comes<br /><span>the Sun</span></h1>
+          <p class="artist">The Beatles <span aria-hidden="true">/</span> <span class="year">1969</span></p>
+          <p class="intro">A little reminder that the grey days pass. George Harrison’s warm, open-hearted classic is three minutes of pure morning light.</p>
+          <button class="sunrise-button" id="sunrise-button" type="button" aria-pressed="false">
+            <span class="button-spark" aria-hidden="true">✳</span>
+            <span id="button-label">Let the sun rise</span>
+          </button>
+          <p class="button-hint" id="button-hint" aria-live="polite">Tap for a little extra sunshine.</p>
+        </div>
+
+        <div class="sun-art" aria-label="Illustration of a golden sun rising over the horizon">
+          <div class="sun-orbit orbit-one" aria-hidden="true"></div>
+          <div class="sun-orbit orbit-two" aria-hidden="true"></div>
+          <div class="sun-disc" id="sun-disc" aria-hidden="true">
+            <span class="sun-rays"></span>
+            <span class="sun-face">☼</span>
+          </div>
+          <div class="horizon" aria-hidden="true"></div>
+          <p class="art-caption">GOOD THINGS<br />ARE ON THEIR WAY</p>
+          <span class="art-number" aria-hidden="true">01</span>
+        </div>
+      </section>
+
+      <section class="listen-section" aria-labelledby="listen-title">
+        <div class="listen-heading">
+          <p class="eyebrow eyebrow-light">Press play, take a breath</p>
+          <h2 id="listen-title">A song for the<br />way back to bright.</h2>
+          <p class="listen-note">The official music video for “Here Comes the Sun.”</p>
+        </div>
+        <div class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/KQetemT1sWc?rel=0"
+              title="The Beatles — Here Comes the Sun (Official Music Video) [2019 Mix]"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <span><span class="playing-dot" aria-hidden="true"></span> THE BEATLES</span>
+            <span>HERE COMES THE SUN · 2019 MIX</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer-note">
+        <span>Made for a brighter day.</span>
+        <span>Turn it up, let the light in <span aria-hidden="true">✳</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
